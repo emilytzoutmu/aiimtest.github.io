@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="臺北醫學大學醫學院人工智慧醫療碩士在職專班單頁介紹網站。">
+  <title>臺北醫學大學 AI 醫療碩士在職專班</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="neural-field" aria-hidden="true"></canvas>
+
+  <header class="site-header" data-animate="drop">
+    <a class="brand" href="#hero" aria-label="回到首頁">
+      <span class="brand-mark">AI</span>
+      <span data-i18n="brand">北醫 AI 醫療專班</span>
+    </a>
+
+    <nav class="nav-links" aria-label="主要導覽">
+      <a href="#about" data-i18n="navAbout">專班簡介</a>
+      <a href="#history" data-i18n="navHistory">歷史成果</a>
+      <a href="#curriculum" data-i18n="navCurriculum">課程</a>
+      <a href="#rules" data-i18n="navRules">法規</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+
+    <div class="actions" aria-label="偏好設定">
+      <button class="icon-button" id="theme-toggle" type="button" aria-label="切換深淺色主題">
+        <span class="sun">☀</span>
+        <span class="moon">◐</span>
+      </button>
+      <button class="pill-button" id="lang-toggle" type="button" aria-label="切換語言">
+        <span data-i18n="langButton">EN</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="hero">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="heroEyebrow">Taipei Medical University</p>
+        <h1 data-i18n="heroTitle">人工智慧醫療碩士在職專班</h1>
+        <p class="lead" data-i18n="heroLead">為臨床、資訊、工程與管理人才打造的 AI 醫療跨域進修基地。</p>
+        <p class="hero-text" data-i18n="heroText">專班聚焦訊號、語意、影像辨識、臨床醫學與智慧醫院等領域，將醫療現場問題轉化為可驗證、可落地、可治理的智慧醫療方案。</p>
+        <div class="hero-tags" aria-label="核心主題">
+          <span data-i18n="tagOne">臨床實務</span>
+          <span data-i18n="tagTwo">醫療資料</span>
+          <span data-i18n="tagThree">智慧醫院</span>
+          <span data-i18n="tagFour">跨域整合</span>
+        </div>
+        <div class="hero-cta">
+          <a class="primary-button" href="#curriculum" data-i18n="ctaCurriculum">探索課程</a>
+          <a class="ghost-button" href="https://aiim.tmu.edu.tw/" target="_blank" rel="noreferrer" data-i18n="ctaOfficial">官方網站</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="AI 醫療主視覺">
+        <div class="data-lab">
+          <div class="hero-photo">
+            <div class="photo-panel lecture-panel">
+              <div class="classroom-board">
+                <span>AI MEDICAL<br>GRADUATE STUDIO</span>
+                <i></i>
+              </div>
+              <div class="student-row">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="photo-panel clinician-panel">
+              <div class="doctor-figure">
+                <span class="head"></span>
+                <span class="coat"></span>
+              </div>
+              <div class="holo-chart">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="photo-panel screen-panel">
+              <div class="edu-screen">
+                <div class="screen-top">
+                  <span>AI MED</span>
+                  <span>COURSE LAB</span>
+                </div>
+                <div class="screen-grid">
+                  <span></span><span></span><span></span><span></span>
+                </div>
+                <div class="lesson-row">
+                  <span></span>
+                  <strong>Clinical AI Studio</strong>
+                </div>
+                <div class="lesson-row">
+                  <span></span>
+                  <strong>Smart Hospital Data</strong>
+                </div>
+                <div class="lesson-row">
+                  <span></span>
+                  <strong>Research Governance</strong>
+                </div>
+              </div>
+            </div>
+            <div class="edu-node node-a">
+              <span></span>
+              <strong>ML</strong>
+            </div>
+            <div class="edu-node node-b">
+              <span></span>
+              <strong data-i18n="nodeMedical">醫療</strong>
+            </div>
+            <div class="edu-node node-c">
+              <span></span>
+              <strong data-i18n="nodeEthics">倫理</strong>
+            </div>
+          </div>
+          <div class="pulse-ring ring-one"></div>
+          <div class="pulse-ring ring-two"></div>
+          <div class="medical-card card-a">
+            <small data-i18n="visualOne">Medical AI</small>
+            <strong>2019→2026</strong>
+          </div>
+          <div class="medical-card card-b">
+            <small data-i18n="visualTwo">Smart Hospital</small>
+            <strong>24/7</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="專班亮點">
+      <div class="ticker-track">
+        <span data-i18n="tickerOne">在職進修</span>
+        <span data-i18n="tickerTwo">AI x 醫學 x 工程</span>
+        <span data-i18n="tickerThree">信義校區</span>
+        <span data-i18n="tickerFour">法規與研究治理</span>
+        <span data-i18n="tickerFive">臨床場域導向</span>
+        <span data-i18n="tickerOne">在職進修</span>
+        <span data-i18n="tickerTwo">AI x 醫學 x 工程</span>
+        <span data-i18n="tickerThree">信義校區</span>
+      </div>
+    </section>
+
+    <section class="section split" id="about">
+      <div>
+        <p class="eyebrow" data-i18n="aboutEyebrow">Program Profile</p>
+        <h2 data-i18n="aboutTitle">專班簡介</h2>
+        <p data-i18n="aboutText">本專班因應人工智慧崛起而設立，教育方向重視生醫專業、跨域整合、團隊合作、國際視野與人文關懷。學生透過精實課程與臨床實務進修，培養能理解醫療現場、也能推動 AI 應用的產業人才。</p>
+      </div>
+      <div class="fact-grid">
+        <article class="fact-card glass">
+          <span class="fact-number" data-count="2019">0</span>
+          <p data-i18n="factOne">官方網站版權起始年，亦呼應專班創設早期階段</p>
+        </article>
+        <article class="fact-card glass">
+          <span class="fact-number" data-count="32">0</span>
+          <p data-i18n="factTwo">官方課程資訊列表收錄筆數</p>
+        </article>
+        <article class="fact-card glass">
+          <span class="fact-number" data-count="11">0</span>
+          <p data-i18n="factThree">招生公告歷年紀錄筆數</p>
+        </article>
+        <article class="fact-card glass">
+          <span class="fact-number" data-count="8">0</span>
+          <p data-i18n="factFour">學程規章與相關表單類型</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="history">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="historyEyebrow">History & Achievements</p>
+        <h2 data-i18n="historyTitle">歷史與豐功偉業</h2>
+        <p data-i18n="historyIntro">以下以官方網站公開資訊整理，呈現專班從招生建立到近期成果的發展脈絡。</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <time>2019</time>
+          <div>
+            <h3 data-i18n="historyOneTitle">第一屆招生與制度啟動</h3>
+            <p data-i18n="historyOneText">官方招生資訊可見 2019 學年度第一屆榜單公告，並在同年度建立組織章程、課程委員會與抵免學分等制度基礎。</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <time>2020-2024</time>
+          <div>
+            <h3 data-i18n="historyTwoTitle">課程與研究治理持續修訂</h3>
+            <p data-i18n="historyTwoText">修業規定、論文計畫書審查、教師指導研究生細則等規範陸續通過與修訂，讓 AI 醫療研究更貼近學術品質與臨床責任。</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <time>2026</time>
+          <div>
+            <h3 data-i18n="historyThreeTitle">近期亮點與師生榮譽</h3>
+            <p data-i18n="historyThreeText">官方最新消息包含畢業專題獲獎、主任獲 MATLAB EXPO 2026 Taiwan 獎項、醫學院院級優良導師與榮升教授等公告。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section curriculum" id="curriculum">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="curriculumEyebrow">Curriculum</p>
+        <h2 data-i18n="curriculumTitle">課程地圖</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-art art-one">
+            <div class="art-dashboard">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="art-data-lines">
+              <i></i><i></i><i></i>
+            </div>
+          </div>
+          <h3 data-i18n="courseOneTitle">AI 基礎與醫療資料</h3>
+          <p data-i18n="courseOneText">從資料治理、模型思維到醫療場域資料品質，建立跨領域溝通的共同語言。</p>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-two">
+            <div class="scan-image">
+              <span></span>
+              <i></i>
+            </div>
+            <div class="detect-box box-a"></div>
+            <div class="detect-box box-b"></div>
+          </div>
+          <h3 data-i18n="courseTwoTitle">影像、訊號與語意辨識</h3>
+          <p data-i18n="courseTwoText">對應官方簡介提到的訊號、語意與影像辨識方向，連結臨床問題與演算法應用。</p>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-three">
+            <div class="hospital-tower">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="command-orbit"></div>
+            <div class="vital-strip">
+              <i></i><i></i><i></i>
+            </div>
+          </div>
+          <h3 data-i18n="courseThreeTitle">智慧醫院與臨床落地</h3>
+          <p data-i18n="courseThreeText">從工作流程、決策支援、病人安全與導入評估，思考醫療 AI 如何真正進入現場。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section rules" id="rules">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="rulesEyebrow">Governance</p>
+        <h2 data-i18n="rulesTitle">法規與學習治理</h2>
+        <p data-i18n="rulesIntro">AI 醫療不是只把模型做準，還需要課程、研究、師生指導與修業流程共同支撐。以下依官方「辦法規章」公開項目整理。</p>
+      </div>
+      <div class="rule-grid">
+        <article class="rule-card glass">
+          <span>01</span>
+          <h3 data-i18n="ruleOneTitle">組織與課程治理</h3>
+          <p data-i18n="ruleOneText">包含組織章程、課程委員會設置辦法，定義專班運作與課程審議機制。</p>
+        </article>
+        <article class="rule-card glass">
+          <span>02</span>
+          <h3 data-i18n="ruleTwoTitle">修業與學分</h3>
+          <p data-i18n="ruleTwoText">包含修業規定、抵免學分施行細則，協助在職學生掌握修課與畢業路徑。</p>
+        </article>
+        <article class="rule-card glass">
+          <span>03</span>
+          <h3 data-i18n="ruleThreeTitle">研究與指導</h3>
+          <p data-i18n="ruleThreeText">包含研究生指導教授資格要點、教師指導研究生細則與論文計畫書審查表。</p>
+        </article>
+        <article class="rule-card glass">
+          <span>04</span>
+          <h3 data-i18n="ruleFourTitle">教學品質</h3>
+          <p data-i18n="ruleFourText">包含教學優良教師評審小組設置辦法及評審辦法，強化教學回饋與品質文化。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section sources" id="sources">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="sourceEyebrow">Sources</p>
+        <h2 data-i18n="sourceTitle">資料來源</h2>
+      </div>
+      <div class="source-list glass">
+        <a href="https://aiim.tmu.edu.tw/" target="_blank" rel="noreferrer" data-i18n="sourceOne">官方首頁與最新消息</a>
+        <a href="https://aiim.tmu.edu.tw/portal_c2_cnt.php?button_num=c2&folder_id=&owner_num=c2_59939" target="_blank" rel="noreferrer" data-i18n="sourceTwo">系所簡介</a>
+        <a href="https://aiim.tmu.edu.tw/portal_c3_cnt.php?button_num=c3&folder_id=&owner_num=c3_61105" target="_blank" rel="noreferrer" data-i18n="sourceThree">課程資訊</a>
+        <a href="https://aiim.tmu.edu.tw/portal_c3_cnt.php?button_num=c3&folder_id=3351&owner_num=c3_58938" target="_blank" rel="noreferrer" data-i18n="sourceFour">辦法規章</a>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-panel glass">
+        <div>
+          <p class="eyebrow" data-i18n="contactEyebrow">Contact</p>
+          <h2 data-i18n="contactTitle">聯絡專班辦公室</h2>
+          <p data-i18n="contactText">地址：110 臺北市信義區吳興街250號，醫學綜合大樓後棟6樓。上班時間：9:00-17:00。</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:aiim@tmu.edu.tw">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+            <span>aiim@tmu.edu.tw</span>
+          </a>
+          <a href="tel:+886227361661">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5 6 7c1 5 6 10 11 11l2-2-3-3-2 1c-2-1-4-3-5-5l1-2z"/></svg>
+            <span>02-2736-1661 #3116</span>
+          </a>
+          <a href="https://aiim.tmu.edu.tw/" target="_blank" rel="noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
+            <span>aiim.tmu.edu.tw</span>
+          </a>
+          <a href="https://www.tmu.edu.tw/" target="_blank" rel="noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 5l9 5-9 5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/><path d="M21 10v6"/></svg>
+            <span>臺北醫學大學</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span data-i18n="footerText">本頁為課程專案示範頁，公開資料取自官方網站並重新整理呈現。</span>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
